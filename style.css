@@ -1,0 +1,258 @@
+ @media (max-width:768px) {
+    .btn-sider{
+        display: block;
+        width: 40px;
+        height: 40px;
+        background-color: #fff;
+        border-radius: 8px;
+        cursor: pointer;
+        position: relative;
+    }
+    .btn-sider::before{
+        content: '';
+        position: absolute;
+        top: 10px;
+        left: 4px ;
+        width: 32px;
+        height: 4px;
+        background-color: var(--main-color);
+        border-radius: 3px; 
+    }
+    .btn-sider::after{
+        content: '';
+        position: absolute;
+        bottom: 10px;
+        left: 4px ;
+        width: 32px;
+        height: 4px;
+        background-color: var(--main-color);
+        border-radius: 3px;
+    }
+    .btn-sider.clicked::before{
+        rotate: 225deg;
+        top: 18px;
+    }
+    .btn-sider.clicked::after{
+        rotate: -225deg;
+        bottom: 18px;
+    }
+    header{
+        padding: 10px 20px;
+    }
+    header nav ,.btns{
+        display: none;
+    }
+    .hero-section , .about-me , .container-box{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+}
+@media (min-width:768px) {
+    .btn-sider{
+        display: none;   
+    }
+    header{
+        padding: 12px 35px;
+    }
+} 
+
+header{
+    padding: 16px 100px;
+     background-color: rgb(0, 50, 66);
+     position: fixed;
+     width: 100%;
+}
+header a , header h1{
+    color:#fff;
+    font-weight: bold;
+}
+header a{
+    font-size: 18px;
+}
+header a:hover{
+    background-color: #fff;
+    color: #003242;
+    border-radius: 30px;
+    padding: 10px 5px;
+}
+header a i{
+    padding: 6px;
+}
+.hero-section{
+    padding: 150px;
+    color: #fff;
+    background: linear-gradient(to right bottom, #001d27, #003242, #005977, #007faa)
+}
+.hero-section h2 ,.hero-section h4{
+    font-weight: bold;
+    font-size: 24px;
+}
+.hero-section span{
+text-decoration-line:underline;
+text-decoration-style: dashed;
+
+}
+.hero-section a{
+    color: #fff;
+    padding: 6px;
+    font-size: 32px;
+    margin-top: 10px;
+}
+.about-me img{
+    width: 400px;
+    border-radius: 12px;
+}
+.about-me p{
+    margin: 20px ;
+    font-weight: bold;
+}
+.about-me a{
+    color: #000;
+   padding: 6px;
+    font-size: 32px;
+    margin-top: 10px;
+}
+.services{
+    padding: 20px;
+   background: linear-gradient(to right bottom, #001d27, #003242, #005977, #007faa)
+}
+.services h1{
+    text-align: center;
+   color: #fff;
+   margin-bottom: 20px;
+}
+.box{
+    width:300px;
+    gap: 8px;
+    border-radius: 10px;
+    text-align: center;
+    display: flex;
+    background-color: #fff;
+    margin: 10px 12px;
+    padding: 8px 16px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.box:hover{
+    transform: translateY(-10px);
+    box-shadow:  0 0 0 4px gray;
+}
+.box p{
+    font-size: 16px;
+    font-weight: 700;
+}
+.box i{
+    font-size: 32px;
+}
+.box button{
+    padding: 8px 12px;
+    width: 85%;
+    border-radius: 8px;
+    background-color: #006283;
+}
+.box button:hover{
+    background-color: #000;
+}
+.box button a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+.works{
+    padding: 20px;
+}
+
+.works h1{
+    text-align: center;
+    margin-bottom: 40px;
+}
+.container-works i{
+    color: #28ce28;
+    
+}
+.works img{
+    width: 350px;
+    border: 3px solid gray;
+    border-radius: 10px;
+    box-shadow: 0 0 2px gray;
+}
+.container-works p{
+    font-weight:600;
+    line-height: 30px;
+    font-size: 18px;
+}
+.works .featurs{
+    padding: 8px;
+}
+.skill-range{
+    position: relative;
+    width: 100px;
+}
+.skills h1{
+    text-align: center;
+    color: #007faa;
+}
+.skill-range span{
+    background-color: #000;
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 5px;
+    position: absolute;
+    right: 42px;
+    top:-1px;
+    
+}
+.container-skill div:nth-child(2) span{
+    right: 35px; 
+}
+.container-skill div:nth-child(3) span{
+    right: 60px;
+}
+.container-skill div:nth-child(4) span , .container-skill div:nth-child(5) span{
+    right:50px ;
+}
+.container-skill div:nth-child(6) span{
+ right: 27px;
+}
+.container-skill div:nth-child(7) span{
+    right: 66px;
+}
+.container-skill div:nth-child(8) span{
+   right: 72px;
+}
+.container-skill  div{
+    margin: 20px 30px;
+    width: 200px;
+}
+.skill-range b{
+    font-weight: 500;
+}
+.skill-range span::before{
+  content: "";
+  width: 0;
+  height: 0;
+  position: absolute;
+  bottom:-17px; 
+  left: 10px;
+  margin-top: -10px;
+  border-style: solid;
+  border-width: 10px;
+  border-color: rgb(17, 9, 9) transparent 
+ transparent transparent;
+}
+.contact-us{
+    padding: 50px 50px;
+     background: linear-gradient(to right bottom, #001d27, #003242, #005977, #007faa)
+}
+.contact-us a{
+    color: #fff;
+    width: 280px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 19px;
+}
+

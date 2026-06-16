@@ -1,0 +1,143 @@
+@charset "utf8";
+/* @import url() */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition:  all 0.6s;
+}
+:root{
+    --main-color:#5c4033;
+    --sub-color:#66310c;
+}
+@font-face {
+    font-family: devmmnd;
+    src: url(../Lemonada-VariableFont_wght.ttf);
+}
+html{
+    direction: ltr;
+    scroll-behavior: smooth;
+}
+.flex-center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.flex-between{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.flex-around{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.flex-evenly{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+ .g-8{ gap: 8px;}
+ .g-12{ gap: 12px;}
+ .g-16{ gap: 16px;}
+ .g-20{ gap: 20px;}
+ .g-32{ gap: 32px;}
+ .g-40{ gap: 40px;}
+
+ .p-8{ padding: 8px;}
+ .p-12{ padding: 12px;}
+ .p-16{ padding: 16px;}
+ .p-20{ padding: 20px;}
+ .p-32{ padding: 32px;}
+ .p-40{ padding: 40px;}
+
+ .r-8{ border-radius: 8px;}
+ .r-12{ border-radius: 12px;}
+ .r-16{ border-radius: 16px;}
+ .r-20{ border-radius: 20px;}
+ .r-32{ border-radius: 32px;}
+ .rounded{ border-radius: 50%;}
+
+.bg-main{
+    background-color: var(--main-color);
+}
+.bg-sub{
+    background-color: var(--sub-color);
+}
+.bg-center{
+    background-position: center;
+}
+.bg-cover{
+    background-size:cover;
+}
+.bg-white{
+    background-color: #fff;
+}
+.bg-black{
+    background-color: #000;
+}
+.txt-main{
+    color: var(--main-color);
+}
+.txt-sub{
+    color: var(--sub-color);
+}
+.txt-black{
+    color:#000;
+}
+.txt-white{
+    color:#fff;
+}
+.txt-center{
+    text-align: center;
+}
+.decoration-text{
+    text-decoration: none;
+}
+.container{
+    width: 100%;
+    min-height:100vh;
+}
+.w-100{
+    width: 100%;
+}
+.h-screen{
+    min-height: 100vh;
+}
+.btn{
+    min-width:80px;
+    padding:6px 12px;
+    background-color: var(--main-color);
+    color: #fff;
+    border: 2px solid #fff;
+    text-decoration: none;
+    /* user-select: none; */
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 12px;
+
+}
+.box-shadow{
+    box-shadow: 0 0 8px #00000088;
+}
+.block{
+    display: block;
+}
+.txt-weight{
+    font-weight: 600;
+}
+.txt-s{ font-size: 1em;}
+.txt-m{font-size: 1.6em;}
+.txt-l{ font-size: 2em;}
+.txt-xl{ font-size: 3em;}
+::selection{
+    color: #fff;
+    background-color: var(--sub-color);
+}
